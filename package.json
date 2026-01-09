@@ -1,0 +1,43 @@
+{
+  "name": "example-with-authjs",
+  "scripts": {
+    "dev": "vinxi dev",
+    "build": "vinxi build",
+    "start": "vinxi start",
+    "lint": "eslint --fix \"**/*.{ts,tsx,js,jsx}\""
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@typescript-eslint/eslint-plugin": "^8.52.0",
+    "@typescript-eslint/parser": "^8.52.0",
+    "eslint": "^9.39.2",
+    "eslint-plugin-solid": "^0.14.5",
+    "typescript": "^5.9.3",
+    "unplugin-solid-styled": "^0.12.0"
+  },
+  "dependencies": {
+    "@auth/core": "^0.34.3",
+    "@kobalte/core": "^0.13.11",
+    "@solidjs/meta": "^0.29.4",
+    "@solidjs/router": "^0.15.4",
+    "@solidjs/start": "^1.2.1",
+    "@tailwindcss/vite": "^4.1.18",
+    "autoprefixer": "^10.4.23",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "postcss": "^8.5.6",
+    "solid-js": "^1.9.10",
+    "solid-motionone": "^1.0.4",
+    "solid-styled": "^0.12.0",
+    "start-authjs": "^1.0.2",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^4.1.18",
+    "tailwindcss-animate": "^1.0.7",
+    "vinxi": "^0.5.10",
+    "zod": "^4.3.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
